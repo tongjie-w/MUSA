@@ -8,7 +8,7 @@ A collection of essential scripts for our research project, excluding raw data p
 
 This folder contains essential scripts for our research on survival model training and nuclei segmentation. These scripts showcase:
 
-0. **Image Segmentation** using the MoNuSeg 2018 dataset for nuclei segmentation.
+0. **Image Segmentation** using the MoNuSeg 2018 dataset for nuclei segmentation. (https://monuseg.grand-challenge.org/Data/)
 1. **Image-based analysis** using the MoNuSeg 2018 dataset for nuclei segmentation.
 2. **Sequence-based analysis**, though the raw sequence preprocessing from FASTA to RNA isoform sequences is not included here.  
 3. **Tabular data analysis** with a survival prediction context.
