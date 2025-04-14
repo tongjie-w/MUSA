@@ -1,7 +1,3 @@
-Below is a sample README.md that you can adapt or copy into your repository. Adjust any sections (like installation, usage examples, or references) based on your project’s specific details.
-
-⸻
-
 Project Title
 
 A collection of essential scripts for our research project, excluding raw data preprocessing steps for RNA sequence data (from FASTA files to RNA isoform sequences). This repository contains scripts for training, feature extraction, and evaluating survival models on different data modalities (image, sequence, and tabular), as well as a Jupyter Notebook for the MoNuSeg 2018 nuclei segmentation task.
